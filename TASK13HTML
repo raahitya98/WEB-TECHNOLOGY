@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job application form</title>
+    <style>
+        h1{
+            background-color: black;
+            color:white;
+        }
+        textarea{
+            width: 200px;
+            height:50px;
+        }
+        input,select,textarea{
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <center><h1>Job Application Form</h1></center>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter Your Full Name">
+        <br>
+        <label>E-Mail:</label>
+        <input type="email" placeholder="Enter your e-mail id">
+        <br>
+        <label>Date Of Birth:</label>
+        <input type="date">
+        <br>
+        <label>Gender:</label>
+        <input type="radio" name="Gender" >Female
+        <input type="radio" name="Gender">Male
+        <input type="radio" name="Gender">others
+        <br>
+        <label>Mobile Number:</label>
+        <input type="number" placeholder="Enter your Number">
+        <br>
+        <label>Job Role:</label>
+        <select>
+            <option value="">Select job role</option>
+            <option>Software Engineer</option>
+            <option>Cyber Security</option>
+            <option>Data science</option>
+        </select>
+        <br>
+        <label>Skills:</label>
+        <input type="checkbox"> Java
+        <input type="checkbox"> Python
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> SQL
+    <br>
+    <label>Upload CV:</label>
+    <input type="file" accept=".pdf,.docx">
+    <br>
+    <label>Self introduction:</label><br>
+    <textarea></textarea>
+    <br>
+    <input type="submit">
+    <input type="reset">
+    </form>
+</body>
+</html>
