@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas</title>
+    <style>
+        h1 {
+            background-color: black;
+            color: aliceblue;
+            text-align: center;
+        }
+        canvas {
+            border: 1px solid red;
+            height: 400px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Canvas</h1>
+    <canvas id="myCanvas"></canvas>
+    <script>
+        var canvas = document.getElementById("myCanvas");
+        var c = canvas.getContext("2d");
+        // Red Rectangle
+        c.fillStyle = "red";
+        c.fillRect(20, 20, 100, 30);
+        // Straight Line
+        c.beginPath();
+        c.moveTo(100, 50);
+        c.lineTo(250, 50);
+        c.stroke();
+        // Red Circle
+        c.beginPath();
+        c.arc(95, 50, 40, 0, 2 * Math.PI);
+        c.strokeStyle = "red";
+        c.stroke();
+        // Filled Text
+        c.font = "30px Arial";
+        c.fillStyle = "silver";
+        c.fillText("CS", 10, 50);
+        // Outlined Text
+        c.strokeStyle = "yellow";
+        c.strokeText("PK", 10, 90);
+    </script>
+</body>
+</html>

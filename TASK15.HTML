@@ -3,46 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Canvas</title>
+    <title>Student Details Table</title>
     <style>
-        h1 {
-            background-color: black;
-            color: aliceblue;
-            text-align: center;
+        body{
+            background-color:mintcream;
+            text-align:center;
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
         }
-        canvas {
-            border: 1px solid red;
-            height: 400px;
-            width: 300px;
+        h1{
+            background-color: powderblue;
+            color:midnightblue;
+            padding: 20px;
+        }
+        table{
+            margin:auto;
+            border-collapse: collapse;
+            width: 80%;
+            font-weight: bold;
+        }
+        th{
+            background-color: thistle;
+            color:indigo;
+            padding: 15px;
+            border: 1px solid lightsteelblue;
+        }
+        td{
+            padding:15px;
+            border:1px solid lightsteelblue;
+            color:darkslategray;
+        }
+        tr:nth-child(even){
+            background-color: aliceblue;
+        }
+        tr:nth-child(odd){
+            background-color: honeydew;
         }
     </style>
 </head>
 <body>
-    <h1>Canvas</h1>
-    <canvas id="myCanvas"></canvas>
-    <script>
-        var canvas = document.getElementById("myCanvas");
-        var c = canvas.getContext("2d");
-        // Red Rectangle
-        c.fillStyle = "red";
-        c.fillRect(20, 20, 100, 30);
-        // Straight Line
-        c.beginPath();
-        c.moveTo(100, 50);
-        c.lineTo(250, 50);
-        c.stroke();
-        // Red Circle
-        c.beginPath();
-        c.arc(95, 50, 40, 0, 2 * Math.PI);
-        c.strokeStyle = "red";
-        c.stroke();
-        // Filled Text
-        c.font = "30px Arial";
-        c.fillStyle = "silver";
-        c.fillText("CS", 10, 50);
-        // Outlined Text
-        c.strokeStyle = "yellow";
-        c.strokeText("PK", 10, 90);
-    </script>
+    <h1>Student Details</h1>
+    <table>
+        <caption>College Student Information</caption>
+        <tr>
+            <th>Roll no</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Year</th>
+            <th>Mobile Number</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Raahitya</td>
+            <td rowspan="2">CSE</td>
+            <td>3rd Year</td>
+            <td>6303049037</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>lilly</td>
+            <td>3rd Year</td>
+            <td>6305700268</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>pinky</td>
+            <td rowspan="2">Cyber Security</td>
+            <td>3rd Year</td>
+            <td>6303040876</td>
+        </tr>
+        <tr>
+            <td>104</td>
+            <td>sunitha</td>
+            <td>3rd Year</td>
+            <td>934799902</td>
+        </tr>
+        <tr>
+            <td>105</td>
+            <td>keshav</td>
+            <td>Data Science</td>
+            <td>2nd Year</td>
+            <td>8765432109</td>
+        </tr>
+        <tr>
+            <td>106</td>
+            <td>lokesh</td>
+            <td>ECE</td>
+            <td>2nd Year</td>
+            <td>6543210987</td>
+        </tr>
+    </table>
 </body>
 </html>
